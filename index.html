@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Digital Services</title>
+    <meta name="description" content="TechNova provides web development, graphic design, SEO and digital services.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">TechNova</h2>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <h1>Grow Your Business With Digital Solutions</h1>
+        <p>We create beautiful websites and help businesses grow online.</p>
+        <a href="#services" class="btn">Explore Services</a>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+        <div class="service-container">
+            <article class="service-card">
+                <h3>Web Development</h3>
+                <p>Modern, responsive and professional websites.</p>
+            </article>
+            <article class="service-card">
+                <h3>Graphic Design</h3>
+                <p>Creative designs for your brand and business.</p>
+            </article>
+            <article class="service-card">
+                <h3>SEO Services</h3>
+                <p>Improve your website's search visibility.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2>About TechNova</h2>
+        <p>
+            We help businesses establish their online presence
+            through creative design and modern technology.
+        </p>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p id="formStatus" role="status"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 TechNova. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
